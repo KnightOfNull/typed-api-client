@@ -1,10 +1,16 @@
 {
-  "name": "typed-api-client",
+  "name": "@/knightofnull/typed-api-client",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "A strictly typed API client with Zod runtime validation",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
   "scripts": {
-    "build": "tsdown src/index.ts --format cjs,esm --dts"
+    "build": "tsdown src/index.ts --format cjs,esm --dts",
+    "test": "vitest run"
   },
   "keywords": [],
   "author": "",
@@ -21,7 +27,8 @@
   "devDependencies": {
     "@types/node": "^26.6.11",
     "tsdown": "^0.23.7",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "axios": "^1.21.1",
